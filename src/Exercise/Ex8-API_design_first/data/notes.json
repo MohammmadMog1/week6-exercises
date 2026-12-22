@@ -16,5 +16,11 @@
     "title": "Node.js Advanced",
     "content": "Study Express and APIs",
     "tags": ["backend", "node"]
+  },
+  {
+    "id": 4,
+    "title": "Nest.js Advanced",
+    "content": "Study Nest and APIs",
+    "tags": ["backend", "node"]
   }
 ]
