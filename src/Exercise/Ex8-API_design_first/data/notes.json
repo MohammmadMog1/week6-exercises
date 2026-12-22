@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Learn Node.js",
+    "content": "Study HTTP module",
+    "tags": ["backend", "node"]
+  },
+  {
+    "id": 2,
+    "title": "Learn React",
+    "content": "Study React Hooks",
+    "tags": ["frontend", "react"]
+  },
+  {
+    "id": 3,
+    "title": "Node.js Advanced",
+    "content": "Study Express and APIs",
+    "tags": ["backend", "node"]
+  }
+]
